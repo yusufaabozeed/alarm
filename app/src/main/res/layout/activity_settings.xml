@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#090D16"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnBackSettings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#1E293B"
+                android:text="رجوع"
+                android:textColor="#FFFFFF" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:text="إعدادات التحدي والصوت"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnPickAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#FF3B5C"
+            android:text="اختيار ملف الصوت (End of the World)"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvAudioStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="#94A3B8"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvVolumeLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="مستوى الصوت: 100%"
+            android:textColor="#FFFFFF" />
+
+        <SeekBar
+            android:id="@+id/seekVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swGradualVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="تدرج ارتفاع الصوت تدريجياً"
+            android:textColor="#E2E8F0" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swLockVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="قفل الصوت (منع توطية المنبه أثناء الرنين)"
+            android:textColor="#E2E8F0" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swFlashlight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تشغيل فلاش الكاميرا مع المنبه"
+            android:textColor="#E2E8F0" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="صعوبة المسائل الرياضية" android:textColor="#94A3B8" />
+        <Spinner android:id="@+id/spinnerDifficulty" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="عدد المسائل المطلوبة" android:textColor="#94A3B8" />
+        <Spinner android:id="@+id/spinnerMathCount" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="عدد الهزات (في تحدي الهز)" android:textColor="#94A3B8" />
+        <Spinner android:id="@+id/spinnerShakeCount" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="مهلة حل التحدي" android:textColor="#94A3B8" />
+        <Spinner android:id="@+id/spinnerSolveTimeout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swWakeCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="تفعيل رسالة (هل إنت صاحي؟) بعد الإغلاق"
+            android:textColor="#FFB020" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="ظهور الرسالة بعد:" android:textColor="#94A3B8" />
+        <Spinner android:id="@+id/spinnerWakeDelay" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#10B981"
+            android:padding="14dp"
+            android:text="حفظ الإعدادات"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
